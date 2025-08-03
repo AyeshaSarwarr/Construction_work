@@ -1,0 +1,85 @@
+.front-elevation-container {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #f4f7fc;
+  }
+  
+  .title {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    color: #333;
+  }
+  
+  .grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    justify-content: center;
+  }
+  
+  .elevation-card {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    cursor: pointer;
+  }
+  
+  .elevation-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+  }
+  
+  .elevation-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  }
+  
+  .property-details {
+    padding: 18px;
+    background-color: #ffffff;
+    border-top: 3px solid #007bff;
+    text-align: left;
+  }
+  
+  .detail-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #e0e7ff;
+  }
+  
+  .detail-row:last-child {
+    border-bottom: none;
+  }
+  
+  .detail-label {
+    font-weight: bold;
+    color: #007bff;
+    font-size: 14px;
+  }
+  
+  .detail-value {
+    color: #555;
+    font-size: 14px;
+  }
+.detailsButton{
+    margin-top: 20px;
+    background-color: #4b4ee9;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  margin-left: 70px;
+  font-size: 1.2rem;
+  border-radius: 5px;
+}  
+
+.detailsButton:hover{
+    background-color: #9ea0f0;
+
+}
